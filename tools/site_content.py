@@ -25,6 +25,10 @@ REGION = "Muğla"
 LAT, LNG = 36.629224, 29.118286
 NUMBER_OF_ROOMS = 14
 MAPS_DIRECTIONS_URL = f"https://www.google.com/maps/dir/?api=1&destination={LAT},{LNG}"
+# Official Google Maps listing for Nakas Hotel (Tuzla). A name search also matches
+# Nakas Suites in Karagözler and zooms the embed out to cover both properties.
+MAPS_PLACE_CID = "9563513877676977259"
+MAPS_PLACE_URL = f"https://maps.google.com/maps?cid={MAPS_PLACE_CID}"
 LASTMOD = "2026-11-27"
 
 # Turkish is served at the site root and is also the x-default.
