@@ -137,7 +137,7 @@ def hotel_jsonld(lang, with_rooms):
         "address": {"@type": "PostalAddress", "streetAddress": C.STREET, "postalCode": C.POSTAL_CODE,
                     "addressLocality": C.CITY, "addressRegion": C.REGION, "addressCountry": "TR"},
         "geo": {"@type": "GeoCoordinates", "latitude": C.LAT, "longitude": C.LNG},
-        "hasMap": "https://maps.google.com/maps?q=Nakas+Hotel+Fethiye+Mugla+Turkey",
+        "hasMap": C.MAPS_PLACE_URL,
         "numberOfRooms": C.NUMBER_OF_ROOMS,
         "amenityFeature": [amenity(t[k]) for k in ("feat3", "feat5", "feat4", "s1_title", "s2_title", "s4_title")],
         "potentialAction": {
@@ -492,7 +492,7 @@ def map_iframe(lang):
     hl = C.LANG_META[lang]["maps_hl"]
     return f"""  <div class="location-map">
     <iframe
-      src="https://maps.google.com/maps?q=Nakas+Hotel+Fethiye+Mugla+Turkey&amp;output=embed&amp;z=17&amp;hl={hl}"
+      src="https://maps.google.com/maps?cid={C.MAPS_PLACE_CID}&amp;output=embed&amp;z=17&amp;hl={hl}"
       allowfullscreen
       loading="lazy"
       referrerpolicy="no-referrer-when-downgrade"
