@@ -64,7 +64,7 @@ FIXES = {
 
 NEW_STRINGS = {
     "tr": {
-        "title_home": "Nakas Hotel | Fethiye Merkezde Denize Yakın Butik Otel",
+        "title_home": "Fethiye Merkez Otel, Denize 100 m | Nakas Hotel",
         "desc_home": "Fethiye merkezde, Tuzla'da denize 100 m mesafede modern butik otel. Penthouse, Standart ve Bahçeli odalar, ücretsiz Wi-Fi, 24 saat hizmet. Direkt rezervasyonla en iyi fiyat.",
         "badge": "Nakas Hotel · Fethiye, Türkiye",
         "h1_home": "Fethiye merkezde<br><em>denize yakın butik otel</em>",
