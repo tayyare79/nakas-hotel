@@ -64,6 +64,8 @@ ICON = {
     "waves": '<path d="M3 17l9-9 9 9"/><path d="M8 12l4-4 4 4"/>',
     "terrace": '<path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><path d="M9 22V12h6v10"/>',
     "calendar": '<rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/>',
+    "coffee": '<path d="M18 8h1a4 4 0 010 8h-1"/><path d="M2 8h16v9a4 4 0 01-4 4H6a4 4 0 01-4-4V8z"/><path d="M6 1v3M10 1v3M14 1v3"/>',
+    "access": '<circle cx="12" cy="5" r="2"/><path d="M12 8v6h5l2 5"/><path d="M8 21a5 5 0 118.5-3.5"/>',
 }
 
 
@@ -139,7 +141,13 @@ def hotel_jsonld(lang, with_rooms):
         "geo": {"@type": "GeoCoordinates", "latitude": C.LAT, "longitude": C.LNG},
         "hasMap": C.MAPS_PLACE_URL,
         "numberOfRooms": C.NUMBER_OF_ROOMS,
-        "amenityFeature": [amenity(t[k]) for k in ("feat3", "feat5", "feat4", "s1_title", "s2_title", "s4_title")],
+        "checkinTime": C.CHECKIN_TIME,
+        "checkoutTime": C.CHECKOUT_TIME,
+        "petsAllowed": False,
+        "paymentAccepted": "Cash, Credit Card, Debit Card",
+        "amenityFeature": [amenity(t[k]) for k in (
+            "feat3", "feat5", "feat4", "amenity_breakfast", "amenity_parking",
+            "amenity_access", "amenity_kitchen", "s1_title", "s2_title", "s4_title")],
         "potentialAction": {
             "@type": "ReserveAction",
             "name": t["book_direct"],
@@ -177,6 +185,9 @@ def page_jsonld(lang, page, title, desc):
             {"@type": "ListItem", "position": 1, "name": t["crumb_home"], "item": abs_url(C.page_path("home", lang))},
             {"@type": "ListItem", "position": 2, "name": text(t[f"nav_{page}"]), "item": url},
         ]})
+    faq = faq_jsonld(lang, page)
+    if faq:
+        graph.append(faq)
     data = json.dumps({"@context": "https://schema.org", "@graph": graph}, ensure_ascii=False, indent=1)
     return data.replace("</", "<\\/")
 
@@ -358,8 +369,11 @@ def chip(icon, label):
 
 def about(lang):
     t = S[lang]
-    chips = "\n      ".join(chip(i, t[k]) for i, k in [("pin", "feat1"), ("home", "feat2"), ("wifi", "feat3"),
-                                                       ("time", "feat4"), ("square", "feat5"), ("bag", "feat6")])
+    chips = "\n      ".join(chip(i, t[k]) for i, k in [
+        ("pin", "feat1"), ("home", "feat2"), ("wifi", "feat3"), ("time", "feat4"),
+        ("square", "feat5"), ("coffee", "feat7"), ("car", "feat8"), ("access", "feat9"),
+        ("bag", "feat6")])
+    rooms = C.page_path("rooms", lang)
     return f"""
 <section class="about" id="about">
   <div class="about-image">{picture("fethiye-bay", t["alt_bay"], "(max-width: 900px) 100vw, 50vw")}</div>
@@ -368,6 +382,8 @@ def about(lang):
     <h2 class="section-title">{t['about_title']}</h2>
     <p class="body-text">{t['about_p1']}</p>
     <p class="body-text">{t['about_p2']}</p>
+    <p class="body-text">{t['about_p3']}</p>
+    <a href="{rooms}" class="text-link">{t['rooms_more']} {ARROW}</a>
     <div class="about-features">
       {chips}
     </div>
@@ -381,15 +397,17 @@ def meta_item(icon, label):
 
 
 ROOMS = [
-    {"id": "penthouse", "img": "penthouse", "n": 1, "tag": lambda t: "Penthouse", "tag_style": "",
+    {"id": "penthouse", "img": "penthouse", "n": 1, "alt": "alt_penthouse", "tag": lambda t: "Penthouse", "tag_style": "",
      "meta": lambda t: [("area", "37 m²"), ("house", t["balcony"]), ("map", t["seaview"])]},
-    {"id": "standard", "img": "standard", "n": 2, "tag": lambda t: t["tag_standard"],
+    {"id": "standard", "img": "standard", "n": 2, "alt": "alt_standard", "tag": lambda t: t["tag_standard"],
      "tag_style": ' style="background:var(--terra);"',
      "meta": lambda t: [("area", t["comfort"]), ("house", t["balcony"]), ("tv", "Smart TV")]},
-    {"id": "garden", "img": "garden", "n": 3, "tag": lambda t: t["tag_garden"],
+    {"id": "garden", "img": "garden", "n": 3, "alt": "alt_garden", "tag": lambda t: t["tag_garden"],
      "tag_style": ' style="background:oklch(55% 0.08 78);"',
      "meta": lambda t: [("leaf", t["privgarden"]), ("shield", t["quiet"])]},
 ]
+HOME_FAQ = [(f"home_faq_q{i}", f"home_faq_a{i}") for i in range(1, 7)]
+ROOMS_FAQ = [(f"rooms_faq_q{i}", f"rooms_faq_a{i}") for i in range(1, 6)]
 
 
 def rooms_section(lang):
@@ -401,7 +419,7 @@ def rooms_section(lang):
         metas = "".join(meta_item(i, l) for i, l in r["meta"](t))
         cards.append(f"""    <div class="room-card anim-el">
       <div class="room-img-wrap">
-        {picture(r["img"], name, "(max-width: 900px) calc(100vw - 64px), calc((100vw - 208px) / 3)", cls="room-img")}
+        {picture(r["img"], t[r["alt"]], "(max-width: 900px) calc(100vw - 64px), calc((100vw - 208px) / 3)", cls="room-img")}
         <div class="room-tag"{r['tag_style']}>{r['tag'](t)}</div>
       </div>
       <div class="room-info">
@@ -507,6 +525,7 @@ def location_details(lang):
       <div class="location-detail">{svg("pin")}<a href="{C.MAPS_DIRECTIONS_URL}" {EXT}>{C.STREET}, {C.POSTAL_CODE} {C.CITY}/{C.REGION}</a></div>
       <div class="location-detail">{svg("phone")}<a href="tel:{C.PHONE}">{C.PHONE_DISPLAY}</a></div>
       <div class="location-detail">{svg("mail")}<a href="mailto:{C.EMAIL}">{C.EMAIL}</a></div>
+      <div class="location-detail">{svg("clock")}<span>{t['stay_times']}</span></div>
       <div class="location-detail">{svg("clock")}<span>{t['loc_transfer']}</span></div>
     </div>"""
 
@@ -524,6 +543,55 @@ def location_section(lang, heading_tag="h2", cta=None):
     {cta}
   </div>
 {map_iframe(lang)}
+</section>
+"""
+
+
+def faq_pairs(page):
+    if page == "home":
+        return HOME_FAQ
+    if page == "rooms":
+        return ROOMS_FAQ
+    return []
+
+
+def faq_jsonld(lang, page):
+    pairs = faq_pairs(page)
+    if not pairs:
+        return None
+    t = S[lang]
+    return {
+        "@type": "FAQPage",
+        "mainEntity": [
+            {"@type": "Question", "name": t[q],
+             "acceptedAnswer": {"@type": "Answer", "text": t[a]}}
+            for q, a in pairs
+        ],
+    }
+
+
+def faq_section(lang, page):
+    t = S[lang]
+    title = t["faq_title"] if page == "home" else t["faq_rooms_title"]
+    items = "\n".join(
+        f"""    <details class="faq-item">
+      <summary>{t[q]}</summary>
+      <p class="body-text">{t[a]}</p>
+    </details>"""
+        for q, a in faq_pairs(page)
+    )
+    book = f'<a href="{C.BOOKING_URL}" {EXT} class="text-link">{t["book_direct"]} {ARROW}</a>'
+    rooms = ""
+    if page == "home":
+        rooms = f' <a href="{C.page_path("rooms", lang)}" class="text-link">{t["rooms_more"]} {ARROW}</a>'
+    return f"""
+<section class="faq-section" id="faq">
+  <div class="label">{t['faq_label']}</div>
+  <h2 class="section-title">{title}</h2>
+  <div class="faq-list">
+{items}
+  </div>
+  <div class="faq-links">{book}{rooms}</div>
 </section>
 """
 
@@ -632,7 +700,7 @@ def tail(lang):
 def home_page(lang):
     return (head(lang, "home", "hotel-ansicht") + nav(lang, "home") + "\n<main>" + hero_home(lang) + stats(lang)
             + about(lang) + rooms_section(lang) + services(lang) + gallery(lang) + location_section(lang)
-            + contact(lang) + "</main>\n" + footer(lang) + tail(lang))
+            + faq_section(lang, "home") + contact(lang) + "</main>\n" + footer(lang) + tail(lang))
 
 
 def rooms_page(lang):
@@ -643,7 +711,7 @@ def rooms_page(lang):
         metas = "".join(meta_item(i, l) for i, l in r["meta"](t))
         details.append(f"""  <article class="room-detail anim-el" id="{r['id']}">
     <div class="room-detail-img">
-      {picture(r["img"], name, "(max-width: 900px) calc(100vw - 64px), calc(50vw - 112px)")}
+      {picture(r["img"], t[r["alt"]], "(max-width: 900px) calc(100vw - 64px), calc(50vw - 112px)")}
       <div class="room-tag"{r['tag_style']}>{r['tag'](t)}</div>
     </div>
     <div>
@@ -661,7 +729,8 @@ def rooms_page(lang):
   <div class="rooms-intro">
     <div class="label">{t['rooms_label']}</div>
     <h2 class="section-title">{t['rooms_title']}</h2>
-    <p class="body-text">{t['about_p2']}</p>
+    <p class="body-text">{t['rooms_intro_p1']}</p>
+    <p class="body-text">{t['rooms_intro_p2']}</p>
     <p class="rooms-count">{t['rooms_count']}</p>
   </div>
 {details}
@@ -673,12 +742,14 @@ def rooms_page(lang):
       {chips}
   </div>
   <a href="{home}#gallery" class="text-link">{t['nav_gallery']} {ARROW}</a>
+  <a href="{C.BOOKING_URL}" {EXT} class="text-link">{t['book_direct']} {ARROW}</a>
 </section>
 """
     secondary = f'<a href="{C.page_path("location", lang)}" class="btn-ghost">{t["nav_location"]}</a>'
     return (head(lang, "rooms", "penthouse") + nav(lang, "rooms") + "\n<main>"
-            + hero_sub(lang, "rooms", "penthouse", t["room1_name"], t["rooms_count"], secondary)
-            + body + location_section(lang) + contact(lang) + "</main>\n" + footer(lang) + tail(lang))
+            + hero_sub(lang, "rooms", "penthouse", t["alt_penthouse"], t["rooms_hero_sub"], secondary)
+            + body + location_section(lang) + faq_section(lang, "rooms") + contact(lang)
+            + "</main>\n" + footer(lang) + tail(lang))
 
 
 def location_page(lang):

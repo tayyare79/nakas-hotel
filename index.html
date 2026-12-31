@@ -5,7 +5,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Fethiye Merkez Otel, Denize 100 m | Nakas Hotel</title>
-<meta name="description" content="Fethiye merkezde, Tuzla'da denize 100 m mesafede modern butik otel. Penthouse, Standart ve Bahçeli odalar, ücretsiz Wi-Fi, 24 saat hizmet. Direkt rezervasyonla en iyi fiyat.">
+<meta name="description" content="Fethiye merkezde, denize 100 m: 14 odalı Nakas Hotel. Ücretsiz kahvaltı, Wi-Fi ve otopark. Klimalı odalar, giriş 14:00. Direkt rezervasyon.">
 <link rel="canonical" href="https://nakas-hotel.com/">
 <link rel="alternate" hreflang="tr" href="https://nakas-hotel.com/">
 <link rel="alternate" hreflang="en" href="https://nakas-hotel.com/en/">
@@ -16,7 +16,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Nakas Hotel">
 <meta property="og:title" content="Fethiye Merkez Otel, Denize 100 m | Nakas Hotel">
-<meta property="og:description" content="Fethiye merkezde, Tuzla'da denize 100 m mesafede modern butik otel. Penthouse, Standart ve Bahçeli odalar, ücretsiz Wi-Fi, 24 saat hizmet. Direkt rezervasyonla en iyi fiyat.">
+<meta property="og:description" content="Fethiye merkezde, denize 100 m: 14 odalı Nakas Hotel. Ücretsiz kahvaltı, Wi-Fi ve otopark. Klimalı odalar, giriş 14:00. Direkt rezervasyon.">
 <meta property="og:url" content="https://nakas-hotel.com/">
 <meta property="og:image" content="https://nakas-hotel.com/photos/opt/og-nakas-hotel-1200x630.jpg">
 <meta property="og:image:width" content="1200">
@@ -29,7 +29,7 @@
 <meta property="og:locale:alternate" content="zh_CN">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Fethiye Merkez Otel, Denize 100 m | Nakas Hotel">
-<meta name="twitter:description" content="Fethiye merkezde, Tuzla'da denize 100 m mesafede modern butik otel. Penthouse, Standart ve Bahçeli odalar, ücretsiz Wi-Fi, 24 saat hizmet. Direkt rezervasyonla en iyi fiyat.">
+<meta name="twitter:description" content="Fethiye merkezde, denize 100 m: 14 odalı Nakas Hotel. Ücretsiz kahvaltı, Wi-Fi ve otopark. Klimalı odalar, giriş 14:00. Direkt rezervasyon.">
 <meta name="twitter:image" content="https://nakas-hotel.com/photos/opt/og-nakas-hotel-1200x630.jpg">
 <link rel="icon" href="/icons/icon-192.png">
 <link rel="manifest" href="/manifest.webmanifest">
@@ -180,6 +180,19 @@ nav.scrolled .nav-book:hover { background: var(--dark); color: white; }
 .amenities { background: var(--sand); padding: 80px; }
 .amenities .about-features { grid-template-columns: repeat(3, auto); justify-content: start; gap: 20px 48px; margin-top: 0; }
 .amenities .section-title { font-size: clamp(30px, 3vw, 40px); }
+.amenities .text-link { margin-right: 28px; }
+
+/* ── FAQ ── */
+.faq-section { padding: 100px 80px 140px; background: var(--cream); }
+.faq-list { max-width: 760px; }
+.faq-item { border-top: 1px solid var(--sand); padding: 8px 0; }
+.faq-item:last-child { border-bottom: 1px solid var(--sand); }
+.faq-item summary { cursor: pointer; font-family: 'Cormorant Garamond', serif; font-size: 22px; font-weight: 400; padding: 16px 0; list-style: none; }
+.faq-item summary::-webkit-details-marker { display: none; }
+.faq-item summary::after { content: '+'; float: right; color: var(--green); font-family: 'DM Sans', sans-serif; font-size: 20px; }
+.faq-item[open] summary::after { content: '–'; }
+.faq-item .body-text { margin-bottom: 16px; }
+.faq-links { display: flex; flex-wrap: wrap; gap: 8px 28px; margin-top: 28px; }
 .room-desc { font-size: 13px; line-height: 1.7; color: var(--mid); font-weight: 300; margin-bottom: 20px; }
 .room-meta { display: flex; gap: 20px; flex-wrap: wrap; border-top: 1px solid var(--sand); padding-top: 16px; }
 .room-meta-item { font-size: 11px; letter-spacing: 0.06em; color: var(--mid); display: flex; align-items: center; gap: 5px; }
@@ -359,6 +372,7 @@ footer { background: var(--dark); padding: 64px 80px 40px; }
   .room-detail:nth-of-type(even) .room-detail-img { order: 0; }
   .amenities { padding: 60px 32px; }
   .amenities .about-features { grid-template-columns: 1fr 1fr; gap: 16px; }
+  .faq-section { padding: 60px 32px 100px; }
 }
 @media (max-width: 560px) {
   nav { padding: 0 16px; }
@@ -383,7 +397,7 @@ footer { background: var(--dark); padding: 64px 80px 40px; }
    "@type": "Hotel",
    "@id": "https://nakas-hotel.com/#hotel",
    "name": "Nakas Hotel",
-   "description": "Fethiye merkezde, Tuzla'da denize 100 m mesafede modern butik otel. Penthouse, Standart ve Bahçeli odalar, ücretsiz Wi-Fi, 24 saat hizmet. Direkt rezervasyonla en iyi fiyat.",
+   "description": "Fethiye merkezde, denize 100 m: 14 odalı Nakas Hotel. Ücretsiz kahvaltı, Wi-Fi ve otopark. Klimalı odalar, giriş 14:00. Direkt rezervasyon.",
    "url": "https://nakas-hotel.com/",
    "image": [
     "https://nakas-hotel.com/photos/opt/og-nakas-hotel-1200x630.jpg",
@@ -425,6 +439,10 @@ footer { background: var(--dark); padding: 64px 80px 40px; }
    },
    "hasMap": "https://maps.google.com/maps?cid=9563513877676977259",
    "numberOfRooms": 14,
+   "checkinTime": "14:00",
+   "checkoutTime": "12:00",
+   "petsAllowed": false,
+   "paymentAccepted": "Cash, Credit Card, Debit Card",
    "amenityFeature": [
     {
      "@type": "LocationFeatureSpecification",
@@ -439,6 +457,26 @@ footer { background: var(--dark); padding: 64px 80px 40px; }
     {
      "@type": "LocationFeatureSpecification",
      "name": "24 Saat Hizmet",
+     "value": true
+    },
+    {
+     "@type": "LocationFeatureSpecification",
+     "name": "Ücretsiz kahvaltı",
+     "value": true
+    },
+    {
+     "@type": "LocationFeatureSpecification",
+     "name": "Ücretsiz otopark",
+     "value": true
+    },
+    {
+     "@type": "LocationFeatureSpecification",
+     "name": "Tekerlekli sandalye erişimi",
+     "value": true
+    },
+    {
+     "@type": "LocationFeatureSpecification",
+     "name": "Bazı odalarda mutfak",
      "value": true
     },
     {
@@ -498,7 +536,7 @@ footer { background: var(--dark); padding: 64px 80px 40px; }
    "@id": "https://nakas-hotel.com/#webpage",
    "url": "https://nakas-hotel.com/",
    "name": "Fethiye Merkez Otel, Denize 100 m | Nakas Hotel",
-   "description": "Fethiye merkezde, Tuzla'da denize 100 m mesafede modern butik otel. Penthouse, Standart ve Bahçeli odalar, ücretsiz Wi-Fi, 24 saat hizmet. Direkt rezervasyonla en iyi fiyat.",
+   "description": "Fethiye merkezde, denize 100 m: 14 odalı Nakas Hotel. Ücretsiz kahvaltı, Wi-Fi ve otopark. Klimalı odalar, giriş 14:00. Direkt rezervasyon.",
    "inLanguage": "tr",
    "isPartOf": {
     "@id": "https://nakas-hotel.com/#website"
@@ -507,6 +545,59 @@ footer { background: var(--dark); padding: 64px 80px 40px; }
     "@id": "https://nakas-hotel.com/#hotel"
    },
    "primaryImageOfPage": "https://nakas-hotel.com/photos/opt/og-nakas-hotel-1200x630.jpg"
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Nakas Hotel Fethiye'nin neresinde?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Tuzla, 531. Sk. No:6, 48300 Fethiye/Muğla. Fethiye merkezde, denize 100 metre mesafededir."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Otel denize ne kadar uzak?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sahile 100 metre yürüme mesafesindedir. Fethiye Körfezi otelin yakınındadır."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Kahvaltı, Wi-Fi ve otopark ücretsiz mi?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Evet. Ücretsiz kahvaltı, ücretsiz Wi-Fi ve ücretsiz otopark vardır."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Giriş ve çıkış saatleri nedir?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Giriş saati 14:00, çıkış saati 12:00'dir."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Havalimanı transferi ve ödeme nasıl?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Dalaman Havalimanı transferi mevcuttur ve ücretlidir. Nakit, kredi kartı ve banka kartı kabul edilir. Otel tekerlekli sandalye ile erişilebilir."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Evcil hayvan, havuz veya spa var mı? Nasıl rezervasyon yapılır?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Evcil hayvan kabul edilmez. Havuz, spa ve spor salonu yoktur. Direkt rezervasyon rezervasyonal.com üzerinden veya +90 530 704 68 93 telefon / WhatsApp ile yapılır."
+     }
+    }
+   ]
   }
  ]
 }
@@ -579,14 +670,19 @@ footer { background: var(--dark); padding: 64px 80px 40px; }
   <div class="about-text">
     <div class="label">Hakkımızda</div>
     <h2 class="section-title">Modern Lüks<br><em>Ege Kıyısında</em></h2>
-    <p class="body-text">Nakas Hotel, turkuaz körfeze hakim eşsiz manzarasıyla Fethiye'nin merkezinde yer almaktadır. Zamansız tasarımı gerçek misafirperverlikle buluşturan modern bir butik oteldir.</p>
-    <p class="body-text">Panoramik manzaralı penthouse, şık standart oda ya da özel bahçeli odamız – her oda kendi karakteriyle bir sığınak.</p>
+    <p class="body-text">Nakas Hotel, Fethiye merkezde Tuzla, 531. Sk. No:6 adresinde 14 odalı bir butik oteldir. Denize 100 metre mesafededir; Fethiye Körfezi, restoranlar ve çarşı yürüme mesafesindedir.</p>
+    <p class="body-text">Ücretsiz kahvaltı, ücretsiz Wi-Fi ve ücretsiz otopark sunulur. Tüm odalar klimalıdır; bazı odalarda mutfak vardır. Giriş 14:00, çıkış 12:00'dir. Otel tekerlekli sandalye ile erişilebilir.</p>
+    <p class="body-text">Penthouse Oda, Standart Oda ve Bahçeli Oda olmak üzere üç oda tipi vardır. Müsaitlik için direkt rezervasyon yapabilir veya WhatsApp ile +90 530 704 68 93 numarasından yazabilirsiniz.</p>
+    <a href="/odalar/" class="text-link">Tüm odaları inceleyin <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
     <div class="about-features">
       <div class="feature-chip"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0116 0z"/><circle cx="12" cy="10" r="3"/></svg><span>Merkezi Konum</span></div>
       <div class="feature-chip"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M2 20h20M4 20V10l8-6 8 6v10"/></svg><span>Denize 100m</span></div>
       <div class="feature-chip"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12.55a11 11 0 0114.08 0M1.42 9a16 16 0 0121.16 0M8.53 16.11a6 6 0 016.95 0M12 20h.01"/></svg><span>Ücretsiz Wi-Fi</span></div>
       <div class="feature-chip"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg><span>24 Saat Hizmet</span></div>
       <div class="feature-chip"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/></svg><span>Tüm Odalar Klimalı</span></div>
+      <div class="feature-chip"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M18 8h1a4 4 0 010 8h-1"/><path d="M2 8h16v9a4 4 0 01-4 4H6a4 4 0 01-4-4V8z"/><path d="M6 1v3M10 1v3M14 1v3"/></svg><span>Ücretsiz Kahvaltı</span></div>
+      <div class="feature-chip"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="1" y="3" width="15" height="13" rx="1"/><path d="M16 8h4l3 3v5h-7V8zM1 18h18"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg><span>Ücretsiz Otopark</span></div>
+      <div class="feature-chip"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="5" r="2"/><path d="M12 8v6h5l2 5"/><path d="M8 21a5 5 0 118.5-3.5"/></svg><span>Tekerlekli Sandalye Erişimi</span></div>
       <div class="feature-chip"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v2"/></svg><span>VIP Transfer</span></div>
     </div>
   </div>
@@ -603,36 +699,36 @@ footer { background: var(--dark); padding: 64px 80px 40px; }
   <div class="rooms-grid">
     <div class="room-card anim-el">
       <div class="room-img-wrap">
-        <picture><source type="image/webp" srcset="/photos/opt/penthouse-480.webp 480w, /photos/opt/penthouse-800.webp 800w, /photos/opt/penthouse-1200.webp 1200w, /photos/opt/penthouse-1600.webp 1600w" sizes="(max-width: 900px) calc(100vw - 64px), calc((100vw - 208px) / 3)"><img src="/photos/opt/penthouse-800.jpg" width="800" height="600" alt="Penthouse Oda" class="room-img" loading="lazy" decoding="async"></picture>
+        <picture><source type="image/webp" srcset="/photos/opt/penthouse-480.webp 480w, /photos/opt/penthouse-800.webp 800w, /photos/opt/penthouse-1200.webp 1200w, /photos/opt/penthouse-1600.webp 1600w" sizes="(max-width: 900px) calc(100vw - 64px), calc((100vw - 208px) / 3)"><img src="/photos/opt/penthouse-800.jpg" width="800" height="600" alt="Nakas Hotel Penthouse Oda, özel balkon, Fethiye" class="room-img" loading="lazy" decoding="async"></picture>
         <div class="room-tag">Penthouse</div>
       </div>
       <div class="room-info">
         <h3 class="room-name"><a href="/odalar/#penthouse">Penthouse Oda</a></h3>
-        <p class="room-desc">37 m² ultra lüks, özel balkon ve Fethiye veya dağ manzarasıyla.</p>
+        <p class="room-desc">37 m² Penthouse Oda; özel balkon ve Fethiye veya dağ manzarasıyla. Klima ve ücretsiz Wi-Fi dahildir. Fethiye merkezde, denize 100 m.</p>
         <div class="room-meta"><div class="room-meta-item"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="1"/></svg><span>37 m²</span></div><div class="room-meta-item"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/></svg><span>Balkon</span></div><div class="room-meta-item"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M1 6v16l7-4 8 4 7-4V2l-7 4-8-4-7 4z"/><path d="M8 2v16M16 6v16"/></svg><span>Deniz Manzarası</span></div></div>
         <a href="https://nakas.rezervasyonal.com/" target="_blank" rel="noopener" class="room-book-link">Rezervasyon <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
       </div>
     </div>
     <div class="room-card anim-el">
       <div class="room-img-wrap">
-        <picture><source type="image/webp" srcset="/photos/opt/standard-480.webp 480w, /photos/opt/standard-800.webp 800w, /photos/opt/standard-1200.webp 1200w, /photos/opt/standard-1600.webp 1600w" sizes="(max-width: 900px) calc(100vw - 64px), calc((100vw - 208px) / 3)"><img src="/photos/opt/standard-800.jpg" width="800" height="600" alt="Standart Oda" class="room-img" loading="lazy" decoding="async"></picture>
+        <picture><source type="image/webp" srcset="/photos/opt/standard-480.webp 480w, /photos/opt/standard-800.webp 800w, /photos/opt/standard-1200.webp 1200w, /photos/opt/standard-1600.webp 1600w" sizes="(max-width: 900px) calc(100vw - 64px), calc((100vw - 208px) / 3)"><img src="/photos/opt/standard-800.jpg" width="800" height="600" alt="Nakas Hotel Standart Oda, Fethiye" class="room-img" loading="lazy" decoding="async"></picture>
         <div class="room-tag" style="background:var(--terra);">Standart</div>
       </div>
       <div class="room-info">
         <h3 class="room-name"><a href="/odalar/#standard">Standart Oda</a></h3>
-        <p class="room-desc">Sıcak toprak tonları, beton tavan ve modern banyosuyla zarif. Cadde veya şehir manzaralı seçenekler.</p>
+        <p class="room-desc">Sıcak toprak tonları, beton tavan ve modern banyolu Standart Oda. Cadde veya şehir manzaralı seçenekler; balkon ve Smart TV. Klima ve ücretsiz Wi-Fi.</p>
         <div class="room-meta"><div class="room-meta-item"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="1"/></svg><span>Konfor</span></div><div class="room-meta-item"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/></svg><span>Balkon</span></div><div class="room-meta-item"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg><span>Smart TV</span></div></div>
         <a href="https://nakas.rezervasyonal.com/" target="_blank" rel="noopener" class="room-book-link">Rezervasyon <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
       </div>
     </div>
     <div class="room-card anim-el">
       <div class="room-img-wrap">
-        <picture><source type="image/webp" srcset="/photos/opt/garden-480.webp 480w, /photos/opt/garden-800.webp 800w, /photos/opt/garden-1200.webp 1200w, /photos/opt/garden-1600.webp 1600w" sizes="(max-width: 900px) calc(100vw - 64px), calc((100vw - 208px) / 3)"><img src="/photos/opt/garden-800.jpg" width="800" height="600" alt="Bahçeli Oda" class="room-img" loading="lazy" decoding="async"></picture>
+        <picture><source type="image/webp" srcset="/photos/opt/garden-480.webp 480w, /photos/opt/garden-800.webp 800w, /photos/opt/garden-1200.webp 1200w, /photos/opt/garden-1600.webp 1600w" sizes="(max-width: 900px) calc(100vw - 64px), calc((100vw - 208px) / 3)"><img src="/photos/opt/garden-800.jpg" width="800" height="600" alt="Nakas Hotel Bahçeli Oda ve özel bahçe, Fethiye" class="room-img" loading="lazy" decoding="async"></picture>
         <div class="room-tag" style="background:oklch(55% 0.08 78);">Bahçe</div>
       </div>
       <div class="room-info">
         <h3 class="room-name"><a href="/odalar/#garden">Bahçeli Oda</a></h3>
-        <p class="room-desc">Odanızdan doğrudan özel bahçeye çıkın – Fethiye'nin kalbinde doğa ve huzur.</p>
+        <p class="room-desc">Bahçeli Oda'dan doğrudan özel bahçeye çıkılır. Fethiye'nin kalbinde sakin bir konaklama; klima ve ücretsiz Wi-Fi.</p>
         <div class="room-meta"><div class="room-meta-item"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 2a10 10 0 010 20M12 2C6.5 2 2 6.5 2 12M12 2c2.5 3 4 7 4 10s-1.5 7-4 10"/></svg><span>Özel Bahçe</span></div><div class="room-meta-item"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg><span>Sakin</span></div></div>
         <a href="https://nakas.rezervasyonal.com/" target="_blank" rel="noopener" class="room-book-link">Rezervasyon <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
       </div>
@@ -678,16 +774,16 @@ footer { background: var(--dark); padding: 64px 80px 40px; }
   <div class="gallery-grid">
     <a class="gallery-item g1 anim-el" href="/photos/opt/hotel-ansicht-1600.webp" data-lightbox aria-label="Fotoğrafı büyüt: Nakas Hotel dış görünüm, Fethiye"><picture><source type="image/webp" srcset="/photos/opt/hotel-ansicht-480.webp 480w, /photos/opt/hotel-ansicht-800.webp 800w, /photos/opt/hotel-ansicht-1200.webp 1200w, /photos/opt/hotel-ansicht-1600.webp 1600w" sizes="(max-width: 900px) calc((100vw - 64px) * 5 / 12), calc((100vw - 160px) * 5 / 12)"><img src="/photos/opt/hotel-ansicht-800.jpg" width="800" height="600" alt="Nakas Hotel dış görünüm, Fethiye" loading="lazy" decoding="async"></picture></a>
     <a class="gallery-item g2 anim-el" href="/photos/opt/penthouse-1600.webp" data-lightbox aria-label="Fotoğrafı büyüt: Penthouse Oda"><picture><source type="image/webp" srcset="/photos/opt/penthouse-480.webp 480w, /photos/opt/penthouse-800.webp 800w, /photos/opt/penthouse-1200.webp 1200w, /photos/opt/penthouse-1600.webp 1600w" sizes="(max-width: 900px) calc((100vw - 64px) * 4 / 12), calc((100vw - 160px) * 4 / 12)"><img src="/photos/opt/penthouse-800.jpg" width="800" height="600" alt="Penthouse Oda" loading="lazy" decoding="async"></picture></a>
-    <a class="gallery-item g3 anim-el" href="/photos/opt/bed-902.webp" data-lightbox aria-label="Fotoğrafı büyüt: Çift kişilik yatak"><picture><source type="image/webp" srcset="/photos/opt/bed-480.webp 480w, /photos/opt/bed-800.webp 800w, /photos/opt/bed-902.webp 902w" sizes="(max-width: 900px) calc((100vw - 64px) * 3 / 12), calc((100vw - 160px) * 3 / 12)"><img src="/photos/opt/bed-800.jpg" width="800" height="1419" alt="Çift kişilik yatak" loading="lazy" decoding="async"></picture></a>
-    <a class="gallery-item g4 anim-el" href="/photos/opt/room-sofa-738.webp" data-lightbox aria-label="Fotoğrafı büyüt: Çift kişilik yatak ve kanepeli oda"><picture><source type="image/webp" srcset="/photos/opt/room-sofa-480.webp 480w, /photos/opt/room-sofa-738.webp 738w" sizes="(max-width: 900px) calc((100vw - 64px) * 3 / 12), calc((100vw - 160px) * 3 / 12)"><img style="object-position:85% 50%" src="/photos/opt/room-sofa-738.jpg" width="738" height="410" alt="Çift kişilik yatak ve kanepeli oda" loading="lazy" decoding="async"></picture></a>
-    <a class="gallery-item g5 anim-el" href="/photos/opt/balcony-1600.webp" data-lightbox aria-label="Fotoğrafı büyüt: Balkondan dağ manzarası"><picture><source type="image/webp" srcset="/photos/opt/balcony-480.webp 480w, /photos/opt/balcony-800.webp 800w, /photos/opt/balcony-1200.webp 1200w, /photos/opt/balcony-1600.webp 1600w" sizes="(max-width: 900px) calc((100vw - 64px) * 5 / 12), calc((100vw - 160px) * 5 / 12)"><img src="/photos/opt/balcony-800.jpg" width="800" height="600" alt="Balkondan dağ manzarası" loading="lazy" decoding="async"></picture></a>
-    <a class="gallery-item g6 anim-el" href="/photos/opt/room-1600.webp" data-lightbox aria-label="Fotoğrafı büyüt: Oda iç görünüm"><picture><source type="image/webp" srcset="/photos/opt/room-480.webp 480w, /photos/opt/room-800.webp 800w, /photos/opt/room-1200.webp 1200w, /photos/opt/room-1600.webp 1600w" sizes="(max-width: 900px) calc((100vw - 64px) * 4 / 12), calc((100vw - 160px) * 4 / 12)"><img src="/photos/opt/room-800.jpg" width="800" height="600" alt="Oda iç görünüm" loading="lazy" decoding="async"></picture></a>
-    <a class="gallery-item g7 anim-el" href="/photos/opt/bathroom-1600.webp" data-lightbox aria-label="Fotoğrafı büyüt: Banyo"><picture><source type="image/webp" srcset="/photos/opt/bathroom-480.webp 480w, /photos/opt/bathroom-800.webp 800w, /photos/opt/bathroom-1200.webp 1200w, /photos/opt/bathroom-1600.webp 1600w" sizes="(max-width: 900px) calc((100vw - 64px) * 4 / 12), calc((100vw - 160px) * 4 / 12)"><img src="/photos/opt/bathroom-800.jpg" width="800" height="600" alt="Banyo" loading="lazy" decoding="async"></picture></a>
-    <a class="gallery-item g8 anim-el" href="/photos/opt/garden-1600.webp" data-lightbox aria-label="Fotoğrafı büyüt: Bahçeli Oda, özel bahçe"><picture><source type="image/webp" srcset="/photos/opt/garden-480.webp 480w, /photos/opt/garden-800.webp 800w, /photos/opt/garden-1200.webp 1200w, /photos/opt/garden-1600.webp 1600w" sizes="(max-width: 900px) calc((100vw - 64px) * 4 / 12), calc((100vw - 160px) * 4 / 12)"><img src="/photos/opt/garden-800.jpg" width="800" height="600" alt="Bahçeli Oda, özel bahçe" loading="lazy" decoding="async"></picture></a>
+    <a class="gallery-item g3 anim-el" href="/photos/opt/bed-902.webp" data-lightbox aria-label="Fotoğrafı büyüt: Nakas Hotel odasında çift kişilik yatak"><picture><source type="image/webp" srcset="/photos/opt/bed-480.webp 480w, /photos/opt/bed-800.webp 800w, /photos/opt/bed-902.webp 902w" sizes="(max-width: 900px) calc((100vw - 64px) * 3 / 12), calc((100vw - 160px) * 3 / 12)"><img src="/photos/opt/bed-800.jpg" width="800" height="1419" alt="Nakas Hotel odasında çift kişilik yatak" loading="lazy" decoding="async"></picture></a>
+    <a class="gallery-item g4 anim-el" href="/photos/opt/room-sofa-738.webp" data-lightbox aria-label="Fotoğrafı büyüt: Nakas Hotel odası, çift kişilik yatak ve kanepe, Fethiye"><picture><source type="image/webp" srcset="/photos/opt/room-sofa-480.webp 480w, /photos/opt/room-sofa-738.webp 738w" sizes="(max-width: 900px) calc((100vw - 64px) * 3 / 12), calc((100vw - 160px) * 3 / 12)"><img style="object-position:85% 50%" src="/photos/opt/room-sofa-738.jpg" width="738" height="410" alt="Nakas Hotel odası, çift kişilik yatak ve kanepe, Fethiye" loading="lazy" decoding="async"></picture></a>
+    <a class="gallery-item g5 anim-el" href="/photos/opt/balcony-1600.webp" data-lightbox aria-label="Fotoğrafı büyüt: Nakas Hotel balkonundan dağ manzarası, Fethiye"><picture><source type="image/webp" srcset="/photos/opt/balcony-480.webp 480w, /photos/opt/balcony-800.webp 800w, /photos/opt/balcony-1200.webp 1200w, /photos/opt/balcony-1600.webp 1600w" sizes="(max-width: 900px) calc((100vw - 64px) * 5 / 12), calc((100vw - 160px) * 5 / 12)"><img src="/photos/opt/balcony-800.jpg" width="800" height="600" alt="Nakas Hotel balkonundan dağ manzarası, Fethiye" loading="lazy" decoding="async"></picture></a>
+    <a class="gallery-item g6 anim-el" href="/photos/opt/room-1600.webp" data-lightbox aria-label="Fotoğrafı büyüt: Nakas Hotel oda iç görünümü, Fethiye"><picture><source type="image/webp" srcset="/photos/opt/room-480.webp 480w, /photos/opt/room-800.webp 800w, /photos/opt/room-1200.webp 1200w, /photos/opt/room-1600.webp 1600w" sizes="(max-width: 900px) calc((100vw - 64px) * 4 / 12), calc((100vw - 160px) * 4 / 12)"><img src="/photos/opt/room-800.jpg" width="800" height="600" alt="Nakas Hotel oda iç görünümü, Fethiye" loading="lazy" decoding="async"></picture></a>
+    <a class="gallery-item g7 anim-el" href="/photos/opt/bathroom-1600.webp" data-lightbox aria-label="Fotoğrafı büyüt: Nakas Hotel oda banyosu"><picture><source type="image/webp" srcset="/photos/opt/bathroom-480.webp 480w, /photos/opt/bathroom-800.webp 800w, /photos/opt/bathroom-1200.webp 1200w, /photos/opt/bathroom-1600.webp 1600w" sizes="(max-width: 900px) calc((100vw - 64px) * 4 / 12), calc((100vw - 160px) * 4 / 12)"><img src="/photos/opt/bathroom-800.jpg" width="800" height="600" alt="Nakas Hotel oda banyosu" loading="lazy" decoding="async"></picture></a>
+    <a class="gallery-item g8 anim-el" href="/photos/opt/garden-1600.webp" data-lightbox aria-label="Fotoğrafı büyüt: Nakas Hotel Bahçeli Oda ve özel bahçe, Fethiye"><picture><source type="image/webp" srcset="/photos/opt/garden-480.webp 480w, /photos/opt/garden-800.webp 800w, /photos/opt/garden-1200.webp 1200w, /photos/opt/garden-1600.webp 1600w" sizes="(max-width: 900px) calc((100vw - 64px) * 4 / 12), calc((100vw - 160px) * 4 / 12)"><img src="/photos/opt/garden-800.jpg" width="800" height="600" alt="Nakas Hotel Bahçeli Oda ve özel bahçe, Fethiye" loading="lazy" decoding="async"></picture></a>
     <a class="gallery-item g9 anim-el" href="/photos/opt/standard-1600.webp" data-lightbox aria-label="Fotoğrafı büyüt: Standart Oda"><picture><source type="image/webp" srcset="/photos/opt/standard-480.webp 480w, /photos/opt/standard-800.webp 800w, /photos/opt/standard-1200.webp 1200w, /photos/opt/standard-1600.webp 1600w" sizes="(max-width: 900px) calc((100vw - 64px) * 4 / 12), calc((100vw - 160px) * 4 / 12)"><img src="/photos/opt/standard-800.jpg" width="800" height="600" alt="Standart Oda" loading="lazy" decoding="async"></picture></a>
     <a class="gallery-item g10 anim-el" href="/photos/opt/fethiye-bay-1280.webp" data-lightbox aria-label="Fotoğrafı büyüt: Fethiye Körfezi ve şehir manzarası"><picture><source type="image/webp" srcset="/photos/opt/fethiye-bay-480.webp 480w, /photos/opt/fethiye-bay-800.webp 800w, /photos/opt/fethiye-bay-1200.webp 1200w, /photos/opt/fethiye-bay-1280.webp 1280w" sizes="(max-width: 900px) calc((100vw - 64px) * 6 / 12), calc((100vw - 160px) * 6 / 12)"><img src="/photos/opt/fethiye-bay-800.jpg" width="800" height="600" alt="Fethiye Körfezi ve şehir manzarası" loading="lazy" decoding="async"></picture></a>
-    <a class="gallery-item g11 anim-el" href="/photos/opt/washbasin-738.webp" data-lightbox aria-label="Fotoğrafı büyüt: Banyo lavabo detayı"><picture><source type="image/webp" srcset="/photos/opt/washbasin-480.webp 480w, /photos/opt/washbasin-738.webp 738w" sizes="(max-width: 900px) calc((100vw - 64px) * 3 / 12), calc((100vw - 160px) * 3 / 12)"><img src="/photos/opt/washbasin-738.jpg" width="738" height="410" alt="Banyo lavabo detayı" loading="lazy" decoding="async"></picture></a>
-    <a class="gallery-item g12 anim-el" href="/photos/opt/bath-1600.webp" data-lightbox aria-label="Fotoğrafı büyüt: Lavabolu banyo"><picture><source type="image/webp" srcset="/photos/opt/bath-480.webp 480w, /photos/opt/bath-800.webp 800w, /photos/opt/bath-1200.webp 1200w, /photos/opt/bath-1600.webp 1600w" sizes="(max-width: 900px) calc((100vw - 64px) * 3 / 12), calc((100vw - 160px) * 3 / 12)"><img src="/photos/opt/bath-800.jpg" width="800" height="600" alt="Lavabolu banyo" loading="lazy" decoding="async"></picture></a>
+    <a class="gallery-item g11 anim-el" href="/photos/opt/washbasin-738.webp" data-lightbox aria-label="Fotoğrafı büyüt: Nakas Hotel banyo lavabo detayı"><picture><source type="image/webp" srcset="/photos/opt/washbasin-480.webp 480w, /photos/opt/washbasin-738.webp 738w" sizes="(max-width: 900px) calc((100vw - 64px) * 3 / 12), calc((100vw - 160px) * 3 / 12)"><img src="/photos/opt/washbasin-738.jpg" width="738" height="410" alt="Nakas Hotel banyo lavabo detayı" loading="lazy" decoding="async"></picture></a>
+    <a class="gallery-item g12 anim-el" href="/photos/opt/bath-1600.webp" data-lightbox aria-label="Fotoğrafı büyüt: Nakas Hotel lavabolu banyo"><picture><source type="image/webp" srcset="/photos/opt/bath-480.webp 480w, /photos/opt/bath-800.webp 800w, /photos/opt/bath-1200.webp 1200w, /photos/opt/bath-1600.webp 1600w" sizes="(max-width: 900px) calc((100vw - 64px) * 3 / 12), calc((100vw - 160px) * 3 / 12)"><img src="/photos/opt/bath-800.jpg" width="800" height="600" alt="Nakas Hotel lavabolu banyo" loading="lazy" decoding="async"></picture></a>
   </div>
 </section>
 
@@ -700,11 +796,12 @@ footer { background: var(--dark); padding: 64px 80px 40px; }
   <div class="location-text">
     <div class="label">Ulaşım & Konum</div>
     <h2 class="section-title">Fethiye'nin<br><em>Kalbinde</em></h2>
-    <p class="body-text">Nakas Hotel, Fethiye Körfezi'ne, restoranlara ve gezilecek yerlere yürüme mesafesindeki Tuzla Sokak'ta yer almaktadır.</p>
+    <p class="body-text">Nakas Hotel, Tuzla, 531. Sk. No:6 adresinde, Fethiye Körfezi'ne, restoranlara ve gezilecek yerlere yürüme mesafesindedir. Denize 100 metredir.</p>
     <div class="location-details">
       <div class="location-detail"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0116 0z"/><circle cx="12" cy="10" r="3"/></svg><a href="https://www.google.com/maps/dir/?api=1&destination=36.629224,29.118286" target="_blank" rel="noopener">Tuzla, 531. Sk. No:6, 48300 Fethiye/Muğla</a></div>
       <div class="location-detail"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.95 12 19.79 19.79 0 01.88 3.38 2 2 0 012.86 1.21h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L7.09 8.91a16 16 0 006 6l1.06-1.06a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg><a href="tel:+905307046893">+90 530 704 68 93</a></div>
       <div class="location-detail"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg><a href="mailto:info@nakashotel.com">info@nakashotel.com</a></div>
+      <div class="location-detail"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg><span>Giriş 14:00 · Çıkış 12:00</span></div>
       <div class="location-detail"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg><span>Dalaman Havalimanı'na yaklaşık 45 dakika (DLM)</span></div>
     </div>
     <a href="/konum/" class="text-link">Konum ve ulaşım bilgileri <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
@@ -718,6 +815,38 @@ footer { background: var(--dark); padding: 64px 80px 40px; }
       title="Nakas Hotel – Google Maps">
     </iframe>
   </div>
+</section>
+
+<section class="faq-section" id="faq">
+  <div class="label">Sık sorulanlar</div>
+  <h2 class="section-title">Fethiye'de konaklama<br><em>hakkında</em></h2>
+  <div class="faq-list">
+    <details class="faq-item">
+      <summary>Nakas Hotel Fethiye'nin neresinde?</summary>
+      <p class="body-text">Tuzla, 531. Sk. No:6, 48300 Fethiye/Muğla. Fethiye merkezde, denize 100 metre mesafededir.</p>
+    </details>
+    <details class="faq-item">
+      <summary>Otel denize ne kadar uzak?</summary>
+      <p class="body-text">Sahile 100 metre yürüme mesafesindedir. Fethiye Körfezi otelin yakınındadır.</p>
+    </details>
+    <details class="faq-item">
+      <summary>Kahvaltı, Wi-Fi ve otopark ücretsiz mi?</summary>
+      <p class="body-text">Evet. Ücretsiz kahvaltı, ücretsiz Wi-Fi ve ücretsiz otopark vardır.</p>
+    </details>
+    <details class="faq-item">
+      <summary>Giriş ve çıkış saatleri nedir?</summary>
+      <p class="body-text">Giriş saati 14:00, çıkış saati 12:00'dir.</p>
+    </details>
+    <details class="faq-item">
+      <summary>Havalimanı transferi ve ödeme nasıl?</summary>
+      <p class="body-text">Dalaman Havalimanı transferi mevcuttur ve ücretlidir. Nakit, kredi kartı ve banka kartı kabul edilir. Otel tekerlekli sandalye ile erişilebilir.</p>
+    </details>
+    <details class="faq-item">
+      <summary>Evcil hayvan, havuz veya spa var mı? Nasıl rezervasyon yapılır?</summary>
+      <p class="body-text">Evcil hayvan kabul edilmez. Havuz, spa ve spor salonu yoktur. Direkt rezervasyon rezervasyonal.com üzerinden veya +90 530 704 68 93 telefon / WhatsApp ile yapılır.</p>
+    </details>
+  </div>
+  <div class="faq-links"><a href="https://nakas.rezervasyonal.com/" target="_blank" rel="noopener" class="text-link">Direkt Rezervasyon <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a> <a href="/odalar/" class="text-link">Tüm odaları inceleyin <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a></div>
 </section>
 
 <section class="contact-section" id="contact">

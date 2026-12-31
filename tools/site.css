@@ -135,6 +135,19 @@ nav.scrolled .nav-book:hover { background: var(--dark); color: white; }
 .amenities { background: var(--sand); padding: 80px; }
 .amenities .about-features { grid-template-columns: repeat(3, auto); justify-content: start; gap: 20px 48px; margin-top: 0; }
 .amenities .section-title { font-size: clamp(30px, 3vw, 40px); }
+.amenities .text-link { margin-right: 28px; }
+
+/* ── FAQ ── */
+.faq-section { padding: 100px 80px 140px; background: var(--cream); }
+.faq-list { max-width: 760px; }
+.faq-item { border-top: 1px solid var(--sand); padding: 8px 0; }
+.faq-item:last-child { border-bottom: 1px solid var(--sand); }
+.faq-item summary { cursor: pointer; font-family: 'Cormorant Garamond', serif; font-size: 22px; font-weight: 400; padding: 16px 0; list-style: none; }
+.faq-item summary::-webkit-details-marker { display: none; }
+.faq-item summary::after { content: '+'; float: right; color: var(--green); font-family: 'DM Sans', sans-serif; font-size: 20px; }
+.faq-item[open] summary::after { content: '–'; }
+.faq-item .body-text { margin-bottom: 16px; }
+.faq-links { display: flex; flex-wrap: wrap; gap: 8px 28px; margin-top: 28px; }
 .room-desc { font-size: 13px; line-height: 1.7; color: var(--mid); font-weight: 300; margin-bottom: 20px; }
 .room-meta { display: flex; gap: 20px; flex-wrap: wrap; border-top: 1px solid var(--sand); padding-top: 16px; }
 .room-meta-item { font-size: 11px; letter-spacing: 0.06em; color: var(--mid); display: flex; align-items: center; gap: 5px; }
@@ -314,6 +327,7 @@ footer { background: var(--dark); padding: 64px 80px 40px; }
   .room-detail:nth-of-type(even) .room-detail-img { order: 0; }
   .amenities { padding: 60px 32px; }
   .amenities .about-features { grid-template-columns: 1fr 1fr; gap: 16px; }
+  .faq-section { padding: 60px 32px 100px; }
 }
 @media (max-width: 560px) {
   nav { padding: 0 16px; }
