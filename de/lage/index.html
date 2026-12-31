@@ -180,6 +180,19 @@ nav.scrolled .nav-book:hover { background: var(--dark); color: white; }
 .amenities { background: var(--sand); padding: 80px; }
 .amenities .about-features { grid-template-columns: repeat(3, auto); justify-content: start; gap: 20px 48px; margin-top: 0; }
 .amenities .section-title { font-size: clamp(30px, 3vw, 40px); }
+.amenities .text-link { margin-right: 28px; }
+
+/* ── FAQ ── */
+.faq-section { padding: 100px 80px 140px; background: var(--cream); }
+.faq-list { max-width: 760px; }
+.faq-item { border-top: 1px solid var(--sand); padding: 8px 0; }
+.faq-item:last-child { border-bottom: 1px solid var(--sand); }
+.faq-item summary { cursor: pointer; font-family: 'Cormorant Garamond', serif; font-size: 22px; font-weight: 400; padding: 16px 0; list-style: none; }
+.faq-item summary::-webkit-details-marker { display: none; }
+.faq-item summary::after { content: '+'; float: right; color: var(--green); font-family: 'DM Sans', sans-serif; font-size: 20px; }
+.faq-item[open] summary::after { content: '–'; }
+.faq-item .body-text { margin-bottom: 16px; }
+.faq-links { display: flex; flex-wrap: wrap; gap: 8px 28px; margin-top: 28px; }
 .room-desc { font-size: 13px; line-height: 1.7; color: var(--mid); font-weight: 300; margin-bottom: 20px; }
 .room-meta { display: flex; gap: 20px; flex-wrap: wrap; border-top: 1px solid var(--sand); padding-top: 16px; }
 .room-meta-item { font-size: 11px; letter-spacing: 0.06em; color: var(--mid); display: flex; align-items: center; gap: 5px; }
@@ -359,6 +372,7 @@ footer { background: var(--dark); padding: 64px 80px 40px; }
   .room-detail:nth-of-type(even) .room-detail-img { order: 0; }
   .amenities { padding: 60px 32px; }
   .amenities .about-features { grid-template-columns: 1fr 1fr; gap: 16px; }
+  .faq-section { padding: 60px 32px 100px; }
 }
 @media (max-width: 560px) {
   nav { padding: 0 16px; }
@@ -383,7 +397,7 @@ footer { background: var(--dark); padding: 64px 80px 40px; }
    "@type": "Hotel",
    "@id": "https://nakas-hotel.com/#hotel",
    "name": "Nakas Hotel",
-   "description": "Modernes Boutique-Hotel im Zentrum von Fethiye an der Tuzla-Straße, 100 m vom Meer. Penthouse, Standard- und Gartenzimmer, kostenloses WLAN, 24h-Service. Direkt zum besten Preis buchen.",
+   "description": "Hotel mit 14 Zimmern im Zentrum von Fethiye, 100 m vom Meer. Kostenloses Frühstück, WLAN und Parken. Klimatisierte Zimmer, Check-in 14:00. Direkt buchen.",
    "url": "https://nakas-hotel.com/de/",
    "image": [
     "https://nakas-hotel.com/photos/opt/og-nakas-hotel-1200x630.jpg",
@@ -425,6 +439,10 @@ footer { background: var(--dark); padding: 64px 80px 40px; }
    },
    "hasMap": "https://maps.google.com/maps?cid=9563513877676977259",
    "numberOfRooms": 14,
+   "checkinTime": "14:00",
+   "checkoutTime": "12:00",
+   "petsAllowed": false,
+   "paymentAccepted": "Cash, Credit Card, Debit Card",
    "amenityFeature": [
     {
      "@type": "LocationFeatureSpecification",
@@ -439,6 +457,26 @@ footer { background: var(--dark); padding: 64px 80px 40px; }
     {
      "@type": "LocationFeatureSpecification",
      "name": "24h-Service",
+     "value": true
+    },
+    {
+     "@type": "LocationFeatureSpecification",
+     "name": "Kostenloses Frühstück",
+     "value": true
+    },
+    {
+     "@type": "LocationFeatureSpecification",
+     "name": "Kostenloser Parkplatz",
+     "value": true
+    },
+    {
+     "@type": "LocationFeatureSpecification",
+     "name": "Rollstuhlgerecht",
+     "value": true
+    },
+    {
+     "@type": "LocationFeatureSpecification",
+     "name": "Küche in einigen Zimmern",
      "value": true
     },
     {
@@ -594,11 +632,12 @@ footer { background: var(--dark); padding: 64px 80px 40px; }
   <div class="location-text">
     <div class="label">Anreise & Lage</div>
     <h2 class="section-title">Im Herzen<br>von <em>Fethiye</em></h2>
-    <p class="body-text">Nakas Hotel befindet sich in der Tuzla-Straße, nur wenige Schritte vom Fethiye-Golf, Restaurants und Sehenswürdigkeiten entfernt.</p>
+    <p class="body-text">Das Nakas Hotel liegt in Tuzla, 531. Sk. No:6, zu Fuß erreichbar von der Bucht von Fethiye, Restaurants und Sehenswürdigkeiten. Das Meer ist 100 Meter entfernt.</p>
     <div class="location-details">
       <div class="location-detail"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0116 0z"/><circle cx="12" cy="10" r="3"/></svg><a href="https://www.google.com/maps/dir/?api=1&destination=36.629224,29.118286" target="_blank" rel="noopener">Tuzla, 531. Sk. No:6, 48300 Fethiye/Muğla</a></div>
       <div class="location-detail"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.95 12 19.79 19.79 0 01.88 3.38 2 2 0 012.86 1.21h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L7.09 8.91a16 16 0 006 6l1.06-1.06a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg><a href="tel:+905307046893">+90 530 704 68 93</a></div>
       <div class="location-detail"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg><a href="mailto:info@nakashotel.com">info@nakashotel.com</a></div>
+      <div class="location-detail"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg><span>Check-in 14:00 · Check-out 12:00</span></div>
       <div class="location-detail"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg><span>Ca. 45 Min. vom Flughafen Dalaman (DLM)</span></div>
     </div>
     <a href="https://www.google.com/maps/dir/?api=1&destination=36.629224,29.118286" target="_blank" rel="noopener" class="btn-primary">Route planen</a>
@@ -651,7 +690,7 @@ footer { background: var(--dark); padding: 64px 80px 40px; }
     <div class="label">Fethiye entdecken</div>
     <h2 class="section-title">Stadttouren</h2>
     <p class="body-text">Ölüdeniz, Kayaköy, Lykische Felsen – wir organisieren Ihre Tour.</p>
-    <p class="body-text">Das Nakas Hotel liegt im Herzen von Fethiye, mit atemberaubendem Blick auf den türkisblauen Golf. Ein modernes Boutique-Hotel, das zeitloses Design mit echter Gastfreundschaft verbindet.</p>
+    <p class="body-text">Das Nakas Hotel ist ein Boutique-Hotel mit 14 Zimmern im Zentrum von Fethiye, Tuzla, 531. Sk. No:6. Es liegt 100 Meter vom Meer; die Bucht von Fethiye, Restaurants und die Innenstadt sind zu Fuß erreichbar.</p>
     <a href="/de/zimmer/" class="text-link">Alle Zimmer ansehen <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
   </div>
 </section>
